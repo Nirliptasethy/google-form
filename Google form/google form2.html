@@ -1,0 +1,257 @@
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admission Form</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ede7f6;
+    padding:30px 0;
+}
+
+.form-container{
+    width:700px;
+    margin:auto;
+}
+
+.header{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.top-line{
+    height:10px;
+    background:#673ab7;
+}
+
+.header-content{
+    padding:30px;
+}
+
+.header h1{
+    font-size:38px;
+    font-weight:400;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#555;
+    font-size:16px;
+}
+
+.question{
+    background:white;
+    border-radius:10px;
+    padding:25px;
+    margin-bottom:18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.question label{
+    display:block;
+    font-size:18px;
+    margin-bottom:12px;
+    font-weight:500;
+}
+
+input[type=text],
+input[type=email],
+input[type=tel],
+input[type=date],
+select,
+textarea{
+
+    width:100%;
+    border:none;
+    border-bottom:2px solid #ccc;
+    outline:none;
+    padding:10px;
+    font-size:16px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    border-bottom:2px solid #673ab7;
+}
+
+textarea{
+    resize:vertical;
+}
+
+.radio-group label{
+    display:block;
+    margin:10px 0;
+    font-size:16px;
+}
+
+button{
+
+    background:#673ab7;
+    color:white;
+    border:none;
+    padding:12px 35px;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+
+}
+
+button:hover{
+    background:#5a2fb2;
+}
+
+.footer{
+    text-align:center;
+    color:#666;
+    margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-container">
+
+<div class="header">
+
+<div class="top-line"></div>
+
+<div class="header-content">
+
+<h1>Admission Form</h1>
+
+<p>Please fill out the admission form carefully.</p>
+
+</div>
+
+</div>
+
+<form>
+
+<div class="question">
+
+<label>Full Name *</label>
+
+<input type="text" placeholder="Your answer" required>
+
+</div>
+
+<div class="question">
+
+<label>Father's Name *</label>
+
+<input type="text" placeholder="Your answer" required>
+
+</div>
+
+<div class="question">
+
+<label>Mother's Name *</label>
+
+<input type="text" placeholder="Your answer" required>
+
+</div>
+
+<div class="question">
+
+<label>Email Address *</label>
+
+<input type="email" placeholder="Your answer" required>
+
+</div>
+
+<div class="question">
+
+<label>Phone Number *</label>
+
+<input type="tel" placeholder="Your answer" required>
+
+</div>
+
+<div class="question">
+
+<label>Date of Birth *</label>
+
+<input type="date" required>
+
+</div>
+
+<div class="question">
+
+<label>Gender *</label>
+
+<div class="radio-group">
+
+<label><input type="radio" name="gender"> Male</label>
+
+<label><input type="radio" name="gender"> Female</label>
+
+<label><input type="radio" name="gender"> Other</label>
+
+</div>
+
+</div>
+
+<div class="question">
+
+<label>Course *</label>
+
+<select required>
+
+<option>Select Course</option>
+
+<option>BCA</option>
+
+<option>B.Sc</option>
+
+<option>B.Com</option>
+
+<option>MCA</option>
+
+<option>MBA</option>
+
+</select>
+
+</div>
+
+<div class="question">
+
+<label>Address *</label>
+
+<textarea rows="4" placeholder="Your answer"></textarea>
+
+</div>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<div class="footer">
+
+<br>
+
+<p>Never submit passwords through this form.</p>
+
+<p>This content is neither created nor endorsed by Google.</p>
+
+</div>
+
+</div>
+
+</body>
